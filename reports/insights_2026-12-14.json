@@ -1,0 +1,1399 @@
+{
+  "generated": "2026-12-14",
+  "buckets": {
+    "overall": {
+      "label": "Overall",
+      "n_roles": 5081,
+      "n_total_including_archived": 5591,
+      "top_titles": [
+        [
+          "Data Analyst",
+          350
+        ],
+        [
+          "Product Analyst",
+          129
+        ],
+        [
+          "Business Analyst",
+          127
+        ],
+        [
+          "Marketing Analyst",
+          127
+        ],
+        [
+          "Creative Technologist",
+          68
+        ],
+        [
+          "Solutions Engineer",
+          61
+        ],
+        [
+          "Technical Artist",
+          54
+        ],
+        [
+          "AI Solutions Engineer",
+          49
+        ],
+        [
+          "AI Engineer",
+          45
+        ],
+        [
+          "Generative AI Associate",
+          39
+        ],
+        [
+          "Creative Strategist",
+          30
+        ],
+        [
+          "Product Data Analyst",
+          26
+        ],
+        [
+          "AI Product Manager",
+          22
+        ],
+        [
+          "AI Enablement Lead",
+          21
+        ],
+        [
+          "Business Data Analyst",
+          21
+        ],
+        [
+          "AI Trainer - Freelance Data Annotator",
+          21
+        ],
+        [
+          "Developer Advocate",
+          20
+        ],
+        [
+          "Prompt Engineer",
+          19
+        ],
+        [
+          "Growth Analyst - AI Trainer",
+          19
+        ],
+        [
+          "AI",
+          18
+        ],
+        [
+          "Growth Analyst",
+          18
+        ],
+        [
+          "AI Video Creator",
+          17
+        ],
+        [
+          "AI Analyst",
+          17
+        ],
+        [
+          "Analyst - AI Trainer",
+          16
+        ],
+        [
+          "AI Artist",
+          15
+        ]
+      ],
+      "top_matched_skills": [
+        [
+          "A/B testing",
+          1290
+        ],
+        [
+          "SQL",
+          1284
+        ],
+        [
+          "Data-driven storytelling",
+          899
+        ],
+        [
+          "Dashboarding / metrics design",
+          781
+        ],
+        [
+          "Prompt engineering",
+          715
+        ],
+        [
+          "Tableau",
+          574
+        ],
+        [
+          "model evaluation",
+          552
+        ],
+        [
+          "Visual direction",
+          511
+        ],
+        [
+          "Experiment design",
+          359
+        ],
+        [
+          "Motion graphics",
+          282
+        ],
+        [
+          "Content strategy",
+          238
+        ],
+        [
+          "API integration",
+          236
+        ],
+        [
+          "cross-functional partnership (engineering/data science)",
+          213
+        ],
+        [
+          "Creative brief interpretation",
+          199
+        ],
+        [
+          "Analytical thinking",
+          185
+        ],
+        [
+          "ComfyUI",
+          177
+        ],
+        [
+          "After Effects",
+          133
+        ],
+        [
+          "Python (Pandas / NumPy / Scikit-learn)",
+          128
+        ],
+        [
+          "Adobe Premiere",
+          102
+        ],
+        [
+          "Editing",
+          91
+        ],
+        [
+          "Teaching / mentoring",
+          87
+        ],
+        [
+          "aesthetic QA",
+          85
+        ],
+        [
+          "Python",
+          84
+        ],
+        [
+          "Stakeholder management",
+          83
+        ],
+        [
+          "Automation",
+          82
+        ],
+        [
+          "Video production",
+          78
+        ],
+        [
+          "Documentation / methodology design",
+          54
+        ],
+        [
+          "Scriptwriting",
+          51
+        ],
+        [
+          "AI image / video generation",
+          44
+        ],
+        [
+          "Agent workflows",
+          43
+        ],
+        [
+          "Figma",
+          37
+        ],
+        [
+          "LoRA training",
+          34
+        ],
+        [
+          "Brand campaigns end-to-end",
+          33
+        ],
+        [
+          "Multi-channel experimentation",
+          33
+        ],
+        [
+          "vibe coding",
+          31
+        ],
+        [
+          "Machine learning basics",
+          28
+        ],
+        [
+          "Written communication",
+          27
+        ],
+        [
+          "Color grading",
+          27
+        ],
+        [
+          "Engagement / KPI optimization",
+          25
+        ],
+        [
+          "content systems / taxonomy design",
+          24
+        ]
+      ],
+      "top_gap_skills": [
+        [
+          "Backend/infra engineering",
+          190
+        ],
+        [
+          "LoRA dataset design",
+          106
+        ],
+        [
+          "Agent workflows",
+          104
+        ],
+        [
+          "Machine learning basics",
+          31
+        ],
+        [
+          "LangChain",
+          24
+        ],
+        [
+          "LangGraph",
+          18
+        ],
+        [
+          "Product management (formal PM role)",
+          17
+        ],
+        [
+          "Design systems",
+          16
+        ],
+        [
+          "Product design (UX/UI)",
+          13
+        ],
+        [
+          "roadmap ownership",
+          12
+        ],
+        [
+          "Financial services domain knowledge",
+          11
+        ],
+        [
+          "product management",
+          11
+        ],
+        [
+          "Gaming domain knowledge",
+          10
+        ],
+        [
+          "Medical/clinical domain knowledge",
+          9
+        ],
+        [
+          "Enterprise sales engineering",
+          9
+        ],
+        [
+          "Stakeholder alignment at PM level",
+          8
+        ],
+        [
+          "User research",
+          7
+        ],
+        [
+          "Product management (formal PM)",
+          7
+        ],
+        [
+          "Enterprise SaaS platform engineering",
+          7
+        ],
+        [
+          "Data pipelines",
+          7
+        ]
+      ],
+      "build_from_tags": [
+        [
+          "Brand",
+          1552
+        ],
+        [
+          "Relocation",
+          1188
+        ],
+        [
+          "Trajectory",
+          1049
+        ],
+        [
+          "Promotion",
+          101
+        ]
+      ],
+      "skill_match_distribution": [
+        [
+          "Low",
+          4352
+        ],
+        [
+          "Medium",
+          641
+        ],
+        [
+          "High",
+          82
+        ],
+        [
+          "Reject",
+          6
+        ]
+      ]
+    },
+    "israel": {
+      "label": "Israel",
+      "n_roles": 1315,
+      "n_total_including_archived": 1367,
+      "top_titles": [
+        [
+          "Data Analyst",
+          125
+        ],
+        [
+          "Business Analyst",
+          48
+        ],
+        [
+          "Product Analyst",
+          45
+        ],
+        [
+          "AI Engineer",
+          39
+        ],
+        [
+          "Marketing Analyst",
+          26
+        ],
+        [
+          "Technical Artist",
+          17
+        ],
+        [
+          "AI Product Manager",
+          16
+        ],
+        [
+          "AI",
+          15
+        ],
+        [
+          "Product Data Analyst",
+          13
+        ],
+        [
+          "AI Solutions Builder",
+          12
+        ],
+        [
+          "Solutions Engineer",
+          12
+        ],
+        [
+          "Business Data Analyst",
+          10
+        ],
+        [
+          "Marketing Data Analyst",
+          10
+        ],
+        [
+          "AI Developer",
+          10
+        ],
+        [
+          "Generative AI Engineer",
+          10
+        ],
+        [
+          "AI Solutions Engineer",
+          9
+        ],
+        [
+          "AI Builder",
+          9
+        ],
+        [
+          "Prompt Engineer",
+          9
+        ],
+        [
+          "AI Lead",
+          8
+        ],
+        [
+          "Analyst",
+          8
+        ],
+        [
+          "AI Researcher",
+          6
+        ],
+        [
+          "Product Manager - Agentic AI",
+          6
+        ],
+        [
+          "AI Solution Engineer",
+          6
+        ],
+        [
+          "AI Tech Lead",
+          6
+        ],
+        [
+          "AI Team Lead",
+          6
+        ]
+      ],
+      "top_matched_skills": [
+        [
+          "SQL",
+          514
+        ],
+        [
+          "A/B testing",
+          471
+        ],
+        [
+          "Data-driven storytelling",
+          347
+        ],
+        [
+          "Dashboarding / metrics design",
+          301
+        ],
+        [
+          "Tableau",
+          290
+        ],
+        [
+          "Experiment design",
+          191
+        ],
+        [
+          "Prompt engineering",
+          127
+        ],
+        [
+          "Analytical thinking",
+          122
+        ],
+        [
+          "model evaluation",
+          110
+        ],
+        [
+          "Visual direction",
+          78
+        ],
+        [
+          "cross-functional partnership (engineering/data science)",
+          69
+        ],
+        [
+          "Python (Pandas / NumPy / Scikit-learn)",
+          66
+        ],
+        [
+          "API integration",
+          64
+        ],
+        [
+          "Content strategy",
+          50
+        ],
+        [
+          "Motion graphics",
+          38
+        ],
+        [
+          "Automation",
+          37
+        ],
+        [
+          "ComfyUI",
+          33
+        ],
+        [
+          "Python",
+          28
+        ],
+        [
+          "After Effects",
+          22
+        ],
+        [
+          "Adobe Premiere",
+          22
+        ],
+        [
+          "Creative brief interpretation",
+          19
+        ],
+        [
+          "aesthetic QA",
+          18
+        ],
+        [
+          "Agent workflows",
+          17
+        ],
+        [
+          "Stakeholder management",
+          17
+        ],
+        [
+          "Documentation / methodology design",
+          15
+        ],
+        [
+          "Multi-channel experimentation",
+          15
+        ],
+        [
+          "Machine learning basics",
+          14
+        ],
+        [
+          "vibe coding",
+          13
+        ],
+        [
+          "LoRA training",
+          13
+        ],
+        [
+          "Teaching / mentoring",
+          11
+        ],
+        [
+          "Video production",
+          10
+        ],
+        [
+          "Editing",
+          10
+        ],
+        [
+          "AI image / video generation",
+          10
+        ],
+        [
+          "Figma",
+          9
+        ],
+        [
+          "Engagement / KPI optimization",
+          8
+        ],
+        [
+          "Scriptwriting",
+          4
+        ],
+        [
+          "Runway",
+          4
+        ],
+        [
+          "Project management",
+          4
+        ],
+        [
+          "Pattern recognition / aesthetic judgment",
+          3
+        ],
+        [
+          "Color grading",
+          2
+        ]
+      ],
+      "top_gap_skills": [
+        [
+          "Backend/infra engineering",
+          84
+        ],
+        [
+          "Agent workflows",
+          35
+        ],
+        [
+          "LoRA dataset design",
+          26
+        ],
+        [
+          "Machine learning basics",
+          14
+        ],
+        [
+          "Product management (formal PM role)",
+          11
+        ],
+        [
+          "roadmap ownership",
+          9
+        ],
+        [
+          "Medical/clinical domain knowledge",
+          9
+        ],
+        [
+          "Gaming domain knowledge",
+          7
+        ],
+        [
+          "LangChain",
+          7
+        ],
+        [
+          "product management",
+          7
+        ],
+        [
+          "B2B SaaS product ownership",
+          6
+        ],
+        [
+          "Design systems",
+          6
+        ],
+        [
+          "LangGraph",
+          6
+        ],
+        [
+          "Product design (UX/UI)",
+          6
+        ],
+        [
+          "HR tech domain knowledge",
+          6
+        ],
+        [
+          "Product management (formal PM)",
+          5
+        ],
+        [
+          "Performance marketing analytics",
+          5
+        ],
+        [
+          "Stakeholder alignment at PM level",
+          4
+        ],
+        [
+          "ML Engineer production code",
+          4
+        ],
+        [
+          "product roadmap ownership",
+          4
+        ]
+      ],
+      "build_from_tags": [
+        [
+          "Trajectory",
+          410
+        ],
+        [
+          "Relocation",
+          313
+        ],
+        [
+          "Brand",
+          285
+        ],
+        [
+          "Promotion",
+          69
+        ]
+      ],
+      "skill_match_distribution": [
+        [
+          "Low",
+          1016
+        ],
+        [
+          "Medium",
+          267
+        ],
+        [
+          "High",
+          30
+        ],
+        [
+          "Reject",
+          2
+        ]
+      ]
+    },
+    "international": {
+      "label": "International (anywhere not Israel)",
+      "n_roles": 3352,
+      "n_total_including_archived": 3805,
+      "top_titles": [
+        [
+          "Data Analyst",
+          169
+        ],
+        [
+          "Product Analyst",
+          77
+        ],
+        [
+          "Creative Technologist",
+          59
+        ],
+        [
+          "Marketing Analyst",
+          59
+        ],
+        [
+          "Business Analyst",
+          48
+        ],
+        [
+          "Solutions Engineer",
+          38
+        ],
+        [
+          "Generative AI Associate",
+          37
+        ],
+        [
+          "Technical Artist",
+          32
+        ],
+        [
+          "AI Solutions Engineer",
+          31
+        ],
+        [
+          "Creative Strategist",
+          22
+        ],
+        [
+          "AI Enablement Lead",
+          20
+        ],
+        [
+          "Developer Advocate",
+          19
+        ],
+        [
+          "AI Trainer - Freelance Data Annotator",
+          19
+        ],
+        [
+          "Growth Analyst - AI Trainer",
+          19
+        ],
+        [
+          "Analyst - AI Trainer",
+          16
+        ],
+        [
+          "AI Enablement Engineer",
+          14
+        ],
+        [
+          "Growth Analyst",
+          14
+        ],
+        [
+          "AI Artist",
+          13
+        ],
+        [
+          "AI Creative Technologist",
+          13
+        ],
+        [
+          "AI Video Creator",
+          12
+        ],
+        [
+          "Applied AI Architect",
+          12
+        ],
+        [
+          "Product Data Analyst",
+          12
+        ],
+        [
+          "AI Strategist",
+          11
+        ],
+        [
+          "Creative Director, AI Video",
+          11
+        ],
+        [
+          "Creative Producer",
+          11
+        ]
+      ],
+      "top_matched_skills": [
+        [
+          "A/B testing",
+          703
+        ],
+        [
+          "SQL",
+          681
+        ],
+        [
+          "Prompt engineering",
+          557
+        ],
+        [
+          "Data-driven storytelling",
+          481
+        ],
+        [
+          "model evaluation",
+          422
+        ],
+        [
+          "Visual direction",
+          414
+        ],
+        [
+          "Dashboarding / metrics design",
+          407
+        ],
+        [
+          "Tableau",
+          240
+        ],
+        [
+          "Motion graphics",
+          233
+        ],
+        [
+          "Content strategy",
+          176
+        ],
+        [
+          "API integration",
+          169
+        ],
+        [
+          "Creative brief interpretation",
+          168
+        ],
+        [
+          "Experiment design",
+          156
+        ],
+        [
+          "cross-functional partnership (engineering/data science)",
+          140
+        ],
+        [
+          "ComfyUI",
+          138
+        ],
+        [
+          "After Effects",
+          104
+        ],
+        [
+          "Editing",
+          76
+        ],
+        [
+          "Adobe Premiere",
+          75
+        ],
+        [
+          "Teaching / mentoring",
+          75
+        ],
+        [
+          "aesthetic QA",
+          66
+        ],
+        [
+          "Stakeholder management",
+          66
+        ],
+        [
+          "Video production",
+          61
+        ],
+        [
+          "Python (Pandas / NumPy / Scikit-learn)",
+          60
+        ],
+        [
+          "Analytical thinking",
+          58
+        ],
+        [
+          "Python",
+          55
+        ],
+        [
+          "Scriptwriting",
+          47
+        ],
+        [
+          "Automation",
+          45
+        ],
+        [
+          "Documentation / methodology design",
+          37
+        ],
+        [
+          "AI image / video generation",
+          32
+        ],
+        [
+          "Brand campaigns end-to-end",
+          32
+        ],
+        [
+          "Figma",
+          28
+        ],
+        [
+          "Agent workflows",
+          25
+        ],
+        [
+          "Color grading",
+          25
+        ],
+        [
+          "Written communication",
+          24
+        ],
+        [
+          "content systems / taxonomy design",
+          22
+        ],
+        [
+          "AI Content Producer",
+          21
+        ],
+        [
+          "LoRA training",
+          20
+        ],
+        [
+          "Verbal communication / presenting",
+          20
+        ],
+        [
+          "vibe coding",
+          18
+        ],
+        [
+          "Brand content",
+          17
+        ]
+      ],
+      "top_gap_skills": [
+        [
+          "Backend/infra engineering",
+          102
+        ],
+        [
+          "LoRA dataset design",
+          76
+        ],
+        [
+          "Agent workflows",
+          68
+        ],
+        [
+          "LangChain",
+          17
+        ],
+        [
+          "Machine learning basics",
+          16
+        ],
+        [
+          "LangGraph",
+          12
+        ],
+        [
+          "Design systems",
+          10
+        ],
+        [
+          "Enterprise sales engineering",
+          9
+        ],
+        [
+          "Financial services domain knowledge",
+          9
+        ],
+        [
+          "Product design (UX/UI)",
+          7
+        ],
+        [
+          "Enterprise SaaS platform engineering",
+          7
+        ],
+        [
+          "Enterprise solution architecture",
+          6
+        ],
+        [
+          "Pre-sales / solutions engineering",
+          6
+        ],
+        [
+          "Technical Program Management",
+          6
+        ],
+        [
+          "Product management (formal PM role)",
+          6
+        ],
+        [
+          "User research",
+          5
+        ],
+        [
+          "Business development / sales motion",
+          5
+        ],
+        [
+          "B2B sales / account management",
+          5
+        ],
+        [
+          "GSI/cloud partner ecosystem experience",
+          5
+        ],
+        [
+          "Solutions architecture / pre-sales engineering",
+          5
+        ]
+      ],
+      "build_from_tags": [
+        [
+          "Brand",
+          1227
+        ],
+        [
+          "Relocation",
+          854
+        ],
+        [
+          "Trajectory",
+          590
+        ],
+        [
+          "Promotion",
+          28
+        ]
+      ],
+      "skill_match_distribution": [
+        [
+          "Low",
+          2956
+        ],
+        [
+          "Medium",
+          345
+        ],
+        [
+          "High",
+          50
+        ],
+        [
+          "Reject",
+          1
+        ]
+      ]
+    }
+  },
+  "gaps": {
+    "overall": [
+      {
+        "skill": "Backend/infra engineering",
+        "demand_count": 190,
+        "lior_level": "Gap"
+      },
+      {
+        "skill": "LoRA dataset design",
+        "demand_count": 106,
+        "lior_level": "Gap"
+      },
+      {
+        "skill": "Agent workflows",
+        "demand_count": 104,
+        "lior_level": "Learning"
+      },
+      {
+        "skill": "Machine learning basics",
+        "demand_count": 31,
+        "lior_level": "Familiar"
+      },
+      {
+        "skill": "LangChain",
+        "demand_count": 24,
+        "lior_level": "Learning"
+      },
+      {
+        "skill": "LangGraph",
+        "demand_count": 18,
+        "lior_level": "Learning"
+      },
+      {
+        "skill": "Product management (formal PM role)",
+        "demand_count": 17,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Design systems",
+        "demand_count": 16,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Product design (UX/UI)",
+        "demand_count": 13,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "roadmap ownership",
+        "demand_count": 12,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Financial services domain knowledge",
+        "demand_count": 11,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "product management",
+        "demand_count": 11,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Gaming domain knowledge",
+        "demand_count": 10,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Medical/clinical domain knowledge",
+        "demand_count": 9,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Enterprise sales engineering",
+        "demand_count": 9,
+        "lior_level": "Not listed"
+      }
+    ],
+    "israel": [
+      {
+        "skill": "Backend/infra engineering",
+        "demand_count": 84,
+        "lior_level": "Gap"
+      },
+      {
+        "skill": "Agent workflows",
+        "demand_count": 35,
+        "lior_level": "Learning"
+      },
+      {
+        "skill": "LoRA dataset design",
+        "demand_count": 26,
+        "lior_level": "Gap"
+      },
+      {
+        "skill": "Machine learning basics",
+        "demand_count": 14,
+        "lior_level": "Familiar"
+      },
+      {
+        "skill": "Product management (formal PM role)",
+        "demand_count": 11,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "roadmap ownership",
+        "demand_count": 9,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Medical/clinical domain knowledge",
+        "demand_count": 9,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Gaming domain knowledge",
+        "demand_count": 7,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "LangChain",
+        "demand_count": 7,
+        "lior_level": "Learning"
+      },
+      {
+        "skill": "product management",
+        "demand_count": 7,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "B2B SaaS product ownership",
+        "demand_count": 6,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Design systems",
+        "demand_count": 6,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "LangGraph",
+        "demand_count": 6,
+        "lior_level": "Learning"
+      },
+      {
+        "skill": "Product design (UX/UI)",
+        "demand_count": 6,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "HR tech domain knowledge",
+        "demand_count": 6,
+        "lior_level": "Not listed"
+      }
+    ],
+    "international": [
+      {
+        "skill": "Backend/infra engineering",
+        "demand_count": 102,
+        "lior_level": "Gap"
+      },
+      {
+        "skill": "LoRA dataset design",
+        "demand_count": 76,
+        "lior_level": "Gap"
+      },
+      {
+        "skill": "Agent workflows",
+        "demand_count": 68,
+        "lior_level": "Learning"
+      },
+      {
+        "skill": "LangChain",
+        "demand_count": 17,
+        "lior_level": "Learning"
+      },
+      {
+        "skill": "Machine learning basics",
+        "demand_count": 16,
+        "lior_level": "Familiar"
+      },
+      {
+        "skill": "LangGraph",
+        "demand_count": 12,
+        "lior_level": "Learning"
+      },
+      {
+        "skill": "Design systems",
+        "demand_count": 10,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Enterprise sales engineering",
+        "demand_count": 9,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Financial services domain knowledge",
+        "demand_count": 9,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Product design (UX/UI)",
+        "demand_count": 7,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Enterprise SaaS platform engineering",
+        "demand_count": 7,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Enterprise solution architecture",
+        "demand_count": 6,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Pre-sales / solutions engineering",
+        "demand_count": 6,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Technical Program Management",
+        "demand_count": 6,
+        "lior_level": "Not listed"
+      },
+      {
+        "skill": "Product management (formal PM role)",
+        "demand_count": 6,
+        "lior_level": "Not listed"
+      }
+    ]
+  }
+}
